@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Privacy Policy — AniMyst",
   description: "Privacy Policy for AniMyst — Anime Character Guessing Game",
 };
 
-const LAST_UPDATED = "October 19, 2026";
+const LAST_UPDATED = "December 21, 2026";
 const CONTACT_EMAIL = "vexloftstudio@gmail.com";
 
 // Shared prose block for policy sections
@@ -43,20 +44,20 @@ export default function PrivacyPage(): React.ReactElement {
         style={{ borderColor: "#1e1b2e", background: "#0a0618" }}
       >
         <div className="mx-auto flex max-w-4xl items-center justify-between">
-          <a
+          <Link
             href="/"
             className="text-xl font-black tracking-tight transition-colors hover:text-[#a78bfa]"
             style={{ color: "#f1f5f9" }}
           >
             AniMyst
-          </a>
-          <a
+          </Link>
+          <Link
             href="/"
             className="text-sm font-medium transition-colors hover:text-[#a78bfa]"
             style={{ color: "#64748b" }}
           >
             &larr; Back to Home
-          </a>
+          </Link>
         </div>
       </header>
 
@@ -75,114 +76,84 @@ export default function PrivacyPage(): React.ReactElement {
         </div>
 
         <div className="flex flex-col gap-10">
-          <PolicySection title="Introduction">
+          <PolicySection title="Who operates AniMyst">
             <p>
-              AniMyst (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) is
-              committed to protecting your privacy. This Privacy Policy explains how we
-              handle information when you use the AniMyst mobile application
-              (&ldquo;App&rdquo;) available on iOS.
-            </p>
-            <p>
-              By downloading or using AniMyst, you agree to the practices described in
-              this policy. If you do not agree, please do not use the App.
+              Vexloft operates AniMyst on iOS and Android. This policy explains
+              how we use information when you play, compete, make purchases or
+              contact us. You can reach us at {CONTACT_EMAIL}.
             </p>
           </PolicySection>
 
-          <PolicySection title="Information We Collect">
+          <PolicySection title="Your account, progress and public profile">
             <p>
-              <strong style={{ color: "#f1f5f9" }}>
-                AniMyst does not collect any personally identifiable information (PII).
-              </strong>{" "}
-              There is no account system, no login, and no registration required. You can
-              play AniMyst completely anonymously.
+              When you connect, our server creates a player account with a device
+              identifier and a player ID. The app saves credentials on your device
+              so you can return to that account. On iOS you can also link an Apple
+              account. We use the identifier supplied by Apple to sign you in.
             </p>
-            <p>We do not collect:</p>
-            <ul className="list-disc pl-6">
-              <li>Names, email addresses, or phone numbers</li>
-              <li>Location data</li>
-              <li>Photos, contacts, or any device content</li>
-              <li>Social media profiles or linked accounts</li>
-            </ul>
-          </PolicySection>
-
-          <PolicySection title="Automatically Collected Data">
             <p>
-              The App may collect limited, anonymized technical data necessary for
-              operation and crash reporting, such as:
+              We store settings, game progress and collection data on the device.
+              We also send game information to our servers to synchronize progress,
+              calculate rewards, maintain balances, process invitations and check
+              scores. This can include your chosen username, profile selections,
+              XP, rune transactions, game statistics, Arena answers and timings.
+              Connections to our services expose technical data such as IP address
+              and app version.
             </p>
-            <ul className="list-disc pl-6">
-              <li>Device type and operating system version (anonymous)</li>
-              <li>App version and session frequency (aggregate only)</li>
-              <li>Crash reports and diagnostic information</li>
-            </ul>
             <p>
-              This data cannot be used to identify you personally and is used solely to
-              improve app stability and performance.
+              Other players can see your public name, profile, featured cards,
+              scores and rank. Choose a nickname that protects your identity.
+              Anyone you send an invite code or a shared result to can see its contents.
             </p>
           </PolicySection>
 
-          <PolicySection title="Game Progress & Local Storage">
+          <PolicySection title="Purchases and reminders">
             <p>
-              All game progress — including your collected cards, rune balance, energy
-              shards, XP, rank, and Daily Challenge streaks — is stored{" "}
-              <strong style={{ color: "#f1f5f9" }}>locally on your device</strong> using
-              Apple&apos;s on-device storage (AsyncStorage / NSUserDefaults). This data
-              never leaves your device and is never transmitted to our servers.
+              Apple or Google processes payments through the App Store or Google Play.
+              We use store product IDs, transaction identifiers and purchase status to
+              deliver items, prevent duplicate credits and restore eligible purchases.
+              Your card details stay with the payment provider.
             </p>
             <p>
-              If you delete the App, this locally stored data will be permanently erased.
-              We do not have the ability to recover it.
+              If you allow notifications, AniMyst can schedule reminders on your
+              device. For remote notifications on supported devices we register a
+              push token, player ID, language and time zone with our server.
+              You can disable notifications in device settings.
             </p>
           </PolicySection>
 
-          <PolicySection title="Advertising (Google AdMob)">
+          <PolicySection title="Advertising and privacy choices">
             <p>
-              AniMyst uses Google AdMob to display advertisements. AdMob may collect
-              and use certain information about your device and ad interactions to serve
-              relevant ads. This may include:
+              We use Google AdMob to show ads, measure performance and help detect
+              fraud. Google and its ad partners may process the Android advertising
+              ID or the iOS advertising identifier (IDFA), IP address, device
+              information, diagnostic information and ad interactions, subject
+              to platform restrictions and your choices.
             </p>
-            <ul className="list-disc pl-6">
-              <li>Advertising identifiers (IDFA on iOS)</li>
-              <li>IP address (used to infer general region)</li>
-              <li>Ad interaction events (impressions, clicks)</li>
-            </ul>
             <p>
-              AdMob&apos;s data collection is governed by the{" "}
-              <a
-                href="https://policies.google.com/privacy"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline transition-colors hover:text-[#a78bfa]"
-                style={{ color: "#7c3aed" }}
-              >
+              Where required, the app presents a Google consent form. You can
+              revisit available ad privacy choices in Profile under Settings.
+              On Android you can manage the advertising ID in system settings.
+              On iOS you can manage tracking permission under Privacy &amp; Security
+              in Settings. Ads may still appear when tracking is disabled.
+              See the{" "}
+              <a href="https://policies.google.com/privacy" className="underline">
                 Google Privacy Policy
-              </a>
-              .
+              </a>.
             </p>
           </PolicySection>
 
-          <PolicySection title="Product Analytics (PostHog)">
+          <PolicySection title="Product analytics">
             <p>
-              Starting with version 1.2.7, AniMyst uses PostHog, a product analytics
-              service, to understand how the App is used: screen views and gameplay
-              events such as opening a pack or finishing the daily character. These
-              events are tied to an anonymous account identifier generated by the App.
-              We do not send your name, email address, contacts, or precise location
-              to PostHog.
-            </p>
-            <p>
-              This data is used only to improve the App. It is not used for advertising
-              and is not shared with data brokers. PostHog processes it under the{" "}
-              <a
-                href="https://posthog.com/privacy"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline transition-colors hover:text-[#a78bfa]"
-                style={{ color: "#7c3aed" }}
-              >
-                PostHog Privacy Policy
-              </a>
-              .
+              We use PostHog to measure screen visits and events such as completing
+              a daily challenge or opening a pack. We link these events to a
+              pseudonymous player identifier to understand how people use the game.
+              On iOS we also use Firebase Analytics to measure installs and app usage.
+              These providers may process information outside your country.
+              See the{" "}
+              <a href="https://posthog.com/privacy" className="underline">PostHog Privacy Policy</a>
+              {" "}and{" "}
+              <a href="https://firebase.google.com/support/privacy" className="underline">Firebase privacy information</a>.
             </p>
           </PolicySection>
 
@@ -195,85 +166,49 @@ export default function PrivacyPage(): React.ReactElement {
             </p>
           </PolicySection>
 
-          <PolicySection title="App Tracking Transparency (iOS)">
+          <PolicySection title="Retention and account deletion">
             <p>
-              In compliance with Apple&apos;s App Tracking Transparency (ATT) framework,
-              the App will request your permission before accessing your device&apos;s
-              advertising identifier (IDFA) for personalised advertising purposes.
+              We keep account and gameplay records while we provide the account.
+              You can delete it in Profile under Settings or follow the{" "}
+              <Link href="/delete-account" className="underline">account deletion instructions</Link>.
+              We process email deletion requests within 30 days. Backup copies
+              expire within 30 days of deletion. Uninstalling the game alone leaves
+              the server account in place. Removing the local app data clears
+              progress stored only on that device.
             </p>
             <p>
-              If you decline tracking permission, AniMyst will still function fully. You
-              will simply receive non-personalised advertisements. You can change your
-              tracking preference at any time via{" "}
-              <strong style={{ color: "#f1f5f9" }}>
-                Settings &rarr; Privacy &amp; Security &rarr; Tracking
-              </strong>
-              .
-            </p>
-          </PolicySection>
-
-          <PolicySection title="GDPR (European Users)">
-            <p>
-              Because AniMyst does not collect personal data, the majority of GDPR
-              obligations do not apply. However, we respect the principles of data
-              minimisation and transparency. If you are located in the European Economic
-              Area (EEA), you have the right to:
-            </p>
-            <ul className="list-disc pl-6">
-              <li>Know what data is collected about you</li>
-              <li>Request deletion of any data we may hold</li>
-              <li>Object to data processing for advertising purposes</li>
-            </ul>
-            <p>
-              To exercise any of these rights, contact us at{" "}
-              <a
-                href={`mailto:${CONTACT_EMAIL}`}
-                className="underline transition-colors hover:text-[#a78bfa]"
-                style={{ color: "#7c3aed" }}
-              >
-                {CONTACT_EMAIL}
-              </a>
-              .
+              Store purchases and subscriptions are managed separately by Apple
+              or Google. Cancel subscriptions through the store where you subscribed.
+              Third-party providers retain their records under their own policies.
             </p>
           </PolicySection>
 
-          <PolicySection title="KVKK (Turkish Users)">
+          <PolicySection title="Your privacy rights">
             <p>
-              AniMyst, Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında kişisel
-              veri işlememektedir. Uygulama içinde hiçbir hesap sistemi veya kayıt
-              gerektiren işlem bulunmamaktadır. Reklam gösterimi amacıyla Google AdMob
-              tarafından cihaz tanımlayıcı bilgileri kullanılabilir; bu işlem KVKK
-              açısından veri sorumlusu sıfatıyla Google tarafından gerçekleştirilmektedir.
-              Sürüm 1.2.7 itibarıyla uygulama kullanımına ilişkin anonim ürün analitiği
-              (ekran görüntülemeleri ve oyun içi olaylar) PostHog aracılığıyla
-              işlenmektedir; bu veriler ad, e-posta veya iletişim bilgisi içermez ve
-              reklam amacıyla kullanılmaz. Bu web sitesinde ziyaret sayısı, açılan
-              sayfa, gelinen site, ülke ve cihaz türünü kendi sunucumuzdaki Umami ile
-              sayarız. Çerez kullanılmaz, IP adresin saklanmaz.
-            </p>
-            <p>
-              KVKK kapsamındaki haklarınızı kullanmak için{" "}
-              <a
-                href={`mailto:${CONTACT_EMAIL}`}
-                className="underline transition-colors hover:text-[#a78bfa]"
-                style={{ color: "#7c3aed" }}
-              >
-                {CONTACT_EMAIL}
-              </a>{" "}
-              adresine e-posta gönderebilirsiniz.
+              Depending on where you live, you may have rights to access, correct,
+              export, restrict or delete your data, object to processing, withdraw
+              consent or contact a data protection authority. Contact {CONTACT_EMAIL}
+              {" "}with your player name or invite code. We may ask for information
+              to confirm account ownership.
             </p>
           </PolicySection>
 
-          <PolicySection title="Children's Privacy">
-            <p>
-              AniMyst is intended for users of all ages, including children under 13.
-              We do not knowingly collect personal information from children. Because the
-              App does not collect any PII from any user, it is compliant with the
-              Children&apos;s Online Privacy Protection Act (COPPA).
+          <PolicySection title="Türkiye’deki kullanıcılar">
+            <p lang="tr">
+              Vexloft, AniMyst hizmetini sunmak için cihaz ve oyuncu kimliğini,
+              seçtiğiniz adı, oyun ilerlemesini ve sıralama bilgilerini işler.
+              Profiliniz ve puanınız diğer oyunculara görünebilir. Reklam ve analiz
+              hizmetleri kapsamında bilgiler yurt dışında işlenebilir. KVKK
+              kapsamındaki talepleriniz için {CONTACT_EMAIL} adresine yazabilir
+              veya profil ayarlarından hesabınızı silebilirsiniz.
             </p>
+          </PolicySection>
+
+          <PolicySection title="Children’s privacy">
             <p>
-              Advertising shown to younger audiences is limited to non-personalised ads
-              in compliance with Google AdMob&apos;s children and family policies.
+              Parents and guardians can contact {CONTACT_EMAIL} to request a
+              review or deletion of information associated with a child’s account.
+              Keep personal details out of public usernames and shared game results.
             </p>
           </PolicySection>
 
@@ -319,20 +254,20 @@ export default function PrivacyPage(): React.ReactElement {
       >
         <div className="mx-auto flex max-w-4xl flex-col items-center gap-4 text-center">
           <nav className="flex gap-6">
-            <a
+            <Link
               href="/privacy"
               className="text-sm transition-colors hover:text-[#a78bfa]"
               style={{ color: "#a78bfa" }}
             >
               Privacy Policy
-            </a>
-            <a
+            </Link>
+            <Link
               href="/support"
               className="text-sm transition-colors hover:text-[#a78bfa]"
               style={{ color: "#64748b" }}
             >
               Support
-            </a>
+            </Link>
           </nav>
           <p className="text-xs" style={{ color: "#64748b" }}>
             &copy; 2026 AniMyst. All rights reserved.

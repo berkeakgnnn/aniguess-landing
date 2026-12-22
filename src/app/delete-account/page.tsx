@@ -110,8 +110,8 @@ export default function DeleteAccountPage(): React.ReactElement {
               </li>
             </ul>
             <p>
-              Progress stored only on your phone (cards, runes, streaks) is
-              removed when you uninstall the app.
+              Clear local app data to remove progress saved only on your phone.
+              Uninstalling the app alone leaves your server account in place.
             </p>
           </Section>
 
