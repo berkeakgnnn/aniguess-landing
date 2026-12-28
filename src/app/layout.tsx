@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://animyst.vexloft.com"),
   title: "AniMyst — Anime Character Guessing Game",
   description:
-    "Guess anime characters from blurred images across 35 series, solve a new anime word puzzle every day, and collect 700 cards. Free on iOS.",
+    "Guess anime characters from blurred images across 40 series, solve a new anime word puzzle every day, and collect 800 cards. Free on iOS.",
   keywords: [
     "anime",
     "guessing game",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "AniMyst — Anime Character Guessing Game",
     description:
-      "Guess anime characters from blurred images across 35 series, solve the daily anime word puzzle, and collect 700 cards.",
+      "Guess anime characters from blurred images across 40 series, solve the daily anime word puzzle, and collect 800 cards.",
     type: "website",
     locale: "en_US",
     url: "/",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "AniMyst — Anime Character Guessing Game",
     description:
-      "Guess anime characters from blurred images across 35 series and collect 700 cards.",
+      "Guess anime characters from blurred images across 40 series and collect 800 cards.",
     images: ["/hero/poster.jpg"],
   },
 };
@@ -56,7 +56,7 @@ const APP_JSON_LD = {
   operatingSystem: 'iOS',
   applicationCategory: 'GameApplication',
   description:
-    'Free iOS anime character quiz: guess blurred anime characters from 35 series, solve a daily anime word puzzle and collect 700 cards.',
+    'Free iOS anime character quiz: guess blurred anime characters from 40 series, solve a daily anime word puzzle and collect 800 cards.',
   url: 'https://animyst.vexloft.com',
   downloadUrl: 'https://apps.apple.com/app/id6786710063',
   inLanguage: ['en', 'tr', 'es', 'pt', 'de', 'ru'],

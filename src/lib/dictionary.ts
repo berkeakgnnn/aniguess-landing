@@ -59,14 +59,14 @@ const en: Dictionary = {
   meta: {
     title: 'AniMyst — Anime Character Guessing Game',
     description:
-      'Guess anime characters from blurred images across 35 series, solve a new anime word puzzle every day, and collect 700 cards. Free on iOS.',
+      'Guess anime characters from blurred images across 40 series, solve a new anime word puzzle every day, and collect 800 cards. Free on iOS.',
   },
   nav: { switchTo: 'Türkçe', switchHref: '/tr' },
   cta: { download: 'Download on the App Store', tryFree: 'Try it free' },
   hero: {
     title: 'Can you name the character?',
-    lede: 'Guess anime characters from a blur. Solve the daily anime word. Collect 700 cards.',
-    meta: 'iOS · Free to play · 35 anime series',
+    lede: 'Guess anime characters from a blur. Solve the daily anime word. Collect 800 cards.',
+    meta: 'iOS · Free to play · 40 anime series',
   },
   mechanic: {
     kicker: 'The game',
@@ -89,7 +89,7 @@ const en: Dictionary = {
   },
   collection: {
     kicker: 'Collection',
-    title: '700 cards. 35 anime.',
+    title: '800 cards. 40 anime.',
     lede:
       'Twenty cards per series, five rarity tiers, one collection. Duplicates convert back into runes, so no pull is wasted.',
     series: 'Anime series',
@@ -120,14 +120,14 @@ const tr: Dictionary = {
   meta: {
     title: 'AniMyst — Anime Karakter Tahmin Oyunu',
     description:
-      '35 anime serisinden bulanık görsellerle karakterleri tahmin et, her gün yeni anime kelime bulmacasını çöz, 700 kart topla. iOS için ücretsiz.',
+      '40 anime serisinden bulanık görsellerle karakterleri tahmin et, her gün yeni anime kelime bulmacasını çöz, 800 kart topla. iOS için ücretsiz.',
   },
   nav: { switchTo: 'English', switchHref: '/' },
   cta: { download: "App Store'dan indir", tryFree: 'Ücretsiz dene' },
   hero: {
     title: 'Karakteri tanıyabilecek misin?',
-    lede: 'Bulanıklıktan anime karakterlerini bil. Günün anime kelimesini çöz. 700 kart topla.',
-    meta: 'iOS · Ücretsiz · 35 anime serisi',
+    lede: 'Bulanıklıktan anime karakterlerini bil. Günün anime kelimesini çöz. 800 kart topla.',
+    meta: 'iOS · Ücretsiz · 40 anime serisi',
   },
   mechanic: {
     kicker: 'Oyun',
@@ -150,7 +150,7 @@ const tr: Dictionary = {
   },
   collection: {
     kicker: 'Koleksiyon',
-    title: '700 kart. 35 anime.',
+    title: '800 kart. 40 anime.',
     lede:
       'Seri başına yirmi kart, beş nadirlik seviyesi, tek koleksiyon. Çift çıkan kartlar rune olarak geri döner, hiçbir açılım boşa gitmez.',
     series: 'Anime serisi',
